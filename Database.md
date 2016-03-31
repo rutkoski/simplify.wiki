@@ -1,4 +1,5 @@
 Simplify Db is composed of three main components defined by these interfaces:
+
 * \Simplify\Db\DatabaseInterface: represents the DBMS
 * \Simplify\Db\QueryObjectInterface: defines a fluent interface for writing and executing queries
 * \Simplify\Db\QueryResultInterface: defines an interface for retrieving the result of a query
@@ -38,7 +39,7 @@ $config['database'] = array(
 );
 ```
 
-## Usage example:
+## Basic usage example:
 
 ```php
 $params = array(
@@ -46,7 +47,7 @@ $params = array(
     'password' => \Simplify::request()->post('password'),
 );
 
-$user = s::db()
+$user = \Simplify::db()
     ->query()
     ->from('users')
     ->where('user_email = :email')
